@@ -240,7 +240,6 @@ GameObject:
   m_Component:
   - component: {fileID: 111316314}
   - component: {fileID: 111316315}
-  - component: {fileID: 111316316}
   m_Layer: 5
   m_Name: STATS
   m_TagString: Untagged
@@ -282,28 +281,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 59091fa5d95f5ae4b922cf781702b40c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::StatisticsManager
-  _stats:
+  _sliders:
   - key: 0
-    value: 0
+    value: {fileID: 429918141}
   - key: 1
-    value: 1
+    value: {fileID: 2113403518}
   - key: 2
-    value: 1
---- !u!114 &111316316
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 111316313}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 66d71dc18110fdd4bb3c789f020d2ab8, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SlidersData
-  <HungrySlider>k__BackingField: {fileID: 1968051121}
-  <ThirstSlider>k__BackingField: {fileID: 2113403518}
-  <RadiationSlider>k__BackingField: {fileID: 429918141}
+    value: {fileID: 1968051121}
 --- !u!1 &317956935
 GameObject:
   m_ObjectHideFlags: 0
@@ -531,7 +515,7 @@ MonoBehaviour:
     m_PressedTrigger: Pressed
     m_SelectedTrigger: Selected
     m_DisabledTrigger: Disabled
-  m_Interactable: 1
+  m_Interactable: 0
   m_TargetGraphic: {fileID: 0}
   m_FillRect: {fileID: 1628421789}
   m_HandleRect: {fileID: 0}
@@ -1099,7 +1083,7 @@ MonoBehaviour:
     m_PressedTrigger: Pressed
     m_SelectedTrigger: Selected
     m_DisabledTrigger: Disabled
-  m_Interactable: 1
+  m_Interactable: 0
   m_TargetGraphic: {fileID: 0}
   m_FillRect: {fileID: 1358505597}
   m_HandleRect: {fileID: 0}
@@ -1188,7 +1172,7 @@ MonoBehaviour:
     m_PressedTrigger: Pressed
     m_SelectedTrigger: Selected
     m_DisabledTrigger: Disabled
-  m_Interactable: 1
+  m_Interactable: 0
   m_TargetGraphic: {fileID: 0}
   m_FillRect: {fileID: 956244179}
   m_HandleRect: {fileID: 0}
