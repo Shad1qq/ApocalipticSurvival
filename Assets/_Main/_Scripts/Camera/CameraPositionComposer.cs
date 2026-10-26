@@ -16,11 +16,11 @@ public class CameraPositionComposer : MonoBehaviour
 
     private void LateUpdate()
     {
-        _xRotation -= _mouseInput.y*_cameraData.Sensitivity.y;
+        _xRotation -= _mouseInput.y*_cameraData.Sensitivity.y*Time.deltaTime;
         _xRotation = Mathf.Clamp(_xRotation, -90, 90);   
 
         transform.localRotation =  Quaternion.Euler(_xRotation, 0, 0);
 
-        _parent.Rotate(Vector3.up*_mouseInput.x*_cameraData.Sensitivity.x);
+        _parent.Rotate(Vector3.up*_mouseInput.x*_cameraData.Sensitivity.x*Time.deltaTime);
     }
 }

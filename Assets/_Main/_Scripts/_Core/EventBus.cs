@@ -9,7 +9,7 @@ public static class EventBus
     {
         Type actionType = typeof(T);
 
-        if(_subscribers.TryGetValue(actionType, out Delegate existDelegate))
+        if(_subscribers.TryGetValue(actionType, out Delegate existDelegate)) 
         {
             _subscribers[actionType] = Delegate.Combine(existDelegate, action);
         }
