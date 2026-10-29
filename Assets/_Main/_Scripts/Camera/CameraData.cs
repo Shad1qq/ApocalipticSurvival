@@ -5,4 +5,7 @@ using UnityEngine;
 public class CameraData
 {
     public Vector2 Sensitivity;
+    public float IdleBobbingStep;
+    public float WalkBobbingStep;
+    public float OffsetYCamera;
 }

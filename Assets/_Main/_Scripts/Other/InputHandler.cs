@@ -2,15 +2,15 @@ using UnityEngine;
 
 public static class InputHandler
 {
-    public static InputSystem _actions;
+    public static InputSystem Actions;
 
     private static bool _isInitialized = false;
 
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
     private static void Initialize()
     {
-        _actions = new InputSystem();
-        _actions.Enable();
+        Actions = new InputSystem();
+        Actions.Enable();
 
         _isInitialized = true;
 
@@ -19,6 +19,6 @@ public static class InputHandler
 
     public static Vector3 ReadDirectionValue()
     {
-        return _actions.Player.Move.ReadValue<Vector3>();
+        return Actions.Player.Move.ReadValue<Vector3>();
     }
 }

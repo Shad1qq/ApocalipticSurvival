@@ -14,8 +14,8 @@ public class SlidersChanger : MonoBehaviour
 
     private void ChangeSliderValue(StatisticFieldChanged @event)
     {
-        Debug.Log(@event.Value);
-        Debug.Log(@event.Key);
+        // Debug.Log(@event.Value);
+        // Debug.Log(@event.Key);
         _sliders[@event.Key].value = @event.Value;
     }
 
