@@ -16,9 +16,15 @@ public class MovementSystem : IMovementSystem
     {
         var sDirection = _brain.Direction;
 
-        var worldDirection = _data.Rigidbody.transform.TransformDirection(sDirection)*_data.Speed;
+        var worldDirection = _data.Rigidbody.transform.TransformDirection(sDirection);
+        Vector3 moveDirection = new Vector3(worldDirection.x, 0, worldDirection.z);
 
-        _data.Rigidbody.linearVelocity = new Vector3(worldDirection.x, CurrentVelocity.y, worldDirection.z);
+        if (moveDirection.sqrMagnitude > 0)
+        {
+            moveDirection.Normalize();
+        }
+
+        _data.Rigidbody.linearVelocity = new Vector3(moveDirection.x*_data.Speed, CurrentVelocity.y, moveDirection.z*_data.Speed);
     }
 
 }

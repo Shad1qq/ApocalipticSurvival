@@ -17,8 +17,7 @@ public class BootstrapInitializer : MonoBehaviour
         //
         if(SceneManager.sceneCountInBuildSettings > 1)
         {
-            var gameScene = SceneManager.LoadSceneAsync(1);
-            await gameScene; 
+            var gameScene = SceneManager.LoadSceneAsync(1);             
         
             gameScene.allowSceneActivation = false;
 

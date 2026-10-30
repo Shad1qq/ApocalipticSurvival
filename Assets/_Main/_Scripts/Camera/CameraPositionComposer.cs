@@ -29,7 +29,7 @@ public class CameraPositionComposer : MonoBehaviour
             _currentBobbingStep = Mathf.SmoothDamp(_currentBobbingStep , _cameraData.IdleBobbingStep, ref _bobbingVelocity, 0.3f); 
         
          
-        Debug.Log(_currentBobbingStep);
+        //Debug.Log(_currentBobbingStep);
     }
 
     private void LateUpdate()
