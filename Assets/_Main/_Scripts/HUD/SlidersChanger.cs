@@ -33,6 +33,6 @@ public class SlidersChanger : MonoBehaviour
 
     private void OnDisable()
     {
-        EventBus.Unsubcribe<StatisticFieldChanged>(ChangeSliderValue);
+        EventBus.Unsubscribe<StatisticFieldChanged>(ChangeSliderValue);
     }
 }

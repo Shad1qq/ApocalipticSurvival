@@ -4,6 +4,7 @@ using UnityEngine;
 public class RadiationZone : MonoBehaviour
 {
     [SerializeField]private float _radius;
+    [SerializeField]private float _zonePower;
 
     [SerializeField]private float _cooldownRadiationAttack;
     private float _startCooldownRadiationAttack;
@@ -25,7 +26,7 @@ public class RadiationZone : MonoBehaviour
             {
                 if(_cooldownRadiationAttack <= 0)
                 {
-                    stats.ChangeDictionaryValue(StatisticKey.Radiation, 0.01f);
+                    stats.ChangeDictionaryValue(StatisticKey.Radiation, _zonePower);
                     _cooldownRadiationAttack = _startCooldownRadiationAttack;
                 }
                     

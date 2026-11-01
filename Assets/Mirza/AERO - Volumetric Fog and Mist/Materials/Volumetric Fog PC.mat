@@ -31,7 +31,7 @@ Material:
   stringTagMap: {}
   disabledShaderPasses:
   - MOTIONVECTORS
-  m_LockedProperties: 
+  m_LockedProperties: _Anisotropy
   m_SavedProperties:
     serializedVersion: 3
     m_TexEnvs:
@@ -133,12 +133,12 @@ Material:
     - _AlphaClip: 0
     - _AlphaToMask: 0
     - _Ambient_Light: 2
-    - _Ambient_Light_Scale: 0.39
-    - _Anisotropy: 0.8
+    - _Ambient_Light_Scale: 0.19
+    - _Anisotropy: 0.75
     - _Anisotropy_Blend: 0.5
     - _Blend: 0
     - _BlendModePreserveSpecular: 1
-    - _Blur_Texture_Blend: 1
+    - _Blur_Texture_Blend: 0
     - _Blur_Texture_Remap_Max: 0.9
     - _Blur_Texture_Remap_Min: 0.5
     - _BumpScale: 1
@@ -146,7 +146,7 @@ Material:
     - _ClearCoatSmoothness: 0
     - _Cull: 2
     - _Cutoff: 0.5
-    - _Density: 0.045
+    - _Density: 0.1
     - _DetailAlbedoMapScale: 1
     - _DetailNormalMapScale: 1
     - _DstBlend: 0
@@ -157,10 +157,10 @@ Material:
     - _ENABLE_MAIN_LIGHT: 1
     - _ENABLE_MAIN_LIGHT_SHADOWS: 1
     - _Enable_Adaptive_Probe_Volumes: 1
-    - _Enable_Additional_Light_Self_Shadow: 0
+    - _Enable_Additional_Light_Self_Shadow: 1
     - _Enable_Additional_Lights_Self_Shadow: 0
     - _Enable_Anisotropy: 1
-    - _Enable_Blur_Texture: 1
+    - _Enable_Blur_Texture: 0
     - _Enable_Height_Fog: 1
     - _Enable_Height_Gradient: 0
     - _Enable_Height_Gradient_LUT: 0
@@ -171,14 +171,14 @@ Material:
     - _Enable_Scattering: 1
     - _Enable_Self_Shadow: 1
     - _Enable_Self_Shadow_Curves: 1
-    - _Enable_Shadow_Colour: 1
+    - _Enable_Shadow_Colour: 0
     - _EnvironmentReflections: 1
     - _GlossMapScale: 0
     - _Glossiness: 0
     - _GlossyReflections: 0
     - _Height: 2
     - _Height_Falloff: 1
-    - _Height_Gradient_Blend: 1
+    - _Height_Gradient_Blend: 0.82
     - _Height_Gradient_Falloff: 1
     - _Height_Gradient_LUT_Blend: 1
     - _Height_Gradient_Length: 2
@@ -189,10 +189,10 @@ Material:
     - _Height_Gradient_Texture_Amplitude: 0.5
     - _Height_Gradient_Texture_Frequency: 1
     - _Height_Gradient_Texture_Power: 1
-    - _Height_Mask_Blend: 0.22
+    - _Height_Mask_Blend: 0.98
     - _Height_Mask_Distance: 1
-    - _Height_Mask_Falloff: 3.74
-    - _Height_Mask_Length: 1.39
+    - _Height_Mask_Falloff: 4
+    - _Height_Mask_Length: 1
     - _Height_Mask_Offset: 0.5
     - _Height_Mask_Remap_Max: 1
     - _Height_Mask_Remap_Min: 0
@@ -209,7 +209,7 @@ Material:
     - _Main_Light_Self_Shadow_Remap_Max: 0.8
     - _Main_Light_Self_Shadow_Remap_Min: 0.2
     - _Main_Light_Self_Shadow_Steps: 4
-    - _Max_Distance: 36.64
+    - _Max_Distance: 42.9
     - _Metallic: 0
     - _OUTPUT: 0
     - _OcclusionStrength: 1
@@ -224,16 +224,16 @@ Material:
     - _Scattering_Remap_Min: 0.2
     - _Self_Shadow_Distance: 2
     - _Self_Shadow_Growth: 2
-    - _Self_Shadow_Power: 2
+    - _Self_Shadow_Power: 2.5
     - _Self_Shadow_Remap_Max: 0.8
-    - _Self_Shadow_Remap_Min: 0.2
+    - _Self_Shadow_Remap_Min: 0.25
     - _Self_Shadow_Steps: 4
     - _Smoothness: 0.5
     - _SmoothnessTextureChannel: 0
     - _SpecularHighlights: 1
     - _SrcBlend: 1
     - _SrcBlendAlpha: 1
-    - _Steps: 8
+    - _Steps: 9
     - _Surface: 0
     - _WorkflowMode: 1
     - _XRMotionVectorsPass: 1
@@ -242,7 +242,7 @@ Material:
     - _BaseColor: {r: 1, g: 1, b: 1, a: 1}
     - _Bottom_Colour: {r: 1, g: 1, b: 1, a: 1}
     - _Color: {r: 1, g: 1, b: 1, a: 1}
-    - _Colour: {r: 0.8396226, g: 0.8396226, b: 0.8396226, a: 1}
+    - _Colour: {r: 1, g: 1, b: 1, a: 1}
     - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
     - _Height_Gradient_Bottom_Colour_Tint: {r: 1, g: 1, b: 1, a: 1}
     - _Height_Gradient_Colour_Bottom: {r: 1, g: 1, b: 1, a: 1}

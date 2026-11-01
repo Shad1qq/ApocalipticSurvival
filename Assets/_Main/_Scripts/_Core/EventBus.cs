@@ -16,7 +16,7 @@ public static class EventBus
         else _subscribers[actionType] = action;
     }
 
-    public static void Unsubcribe<T>(Action<T> action) where T : class
+    public static void Unsubscribe<T>(Action<T> action) where T : class
     {
         Type actionType = typeof(T);
 
